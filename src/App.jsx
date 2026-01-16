@@ -76,7 +76,7 @@ export default function App() {
   function checkIfHighScore() {
     if (totalPoints > leaders[leaders.length - 1].totalPoints) {
       const leaderTable = [...leaders];
-      const existsInTable = leaderTable.find((el, index) => el.name === name);
+      const existsInTable = leaderTable.find((el) => el.name === name);
 
       if (existsInTable && existsInTable.totalPoints < totalPoints) {
         leaderTable.splice(leaderTable.indexOf(existsInTable), 1);
@@ -103,7 +103,7 @@ export default function App() {
         }
         return response.json();
       })
-      .then(function (res) {
+      .then(function () {
         setName("");
         setClicks(0);
         setTotalPoints(0);

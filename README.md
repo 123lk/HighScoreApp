@@ -1,41 +1,42 @@
-# HighScoreApp
+# High Score App (Sample)
 
-## Available Scripts
+This is a previous project demonstrating:
 
-In the project directory, you can run:
+- React component structure
+- State management with `useState`
+- Handling user interactions
+- Code clarity and approach to problem solving
 
-### `npm install`
-
-To install the relevant dependencies needed to run the app.
-
-### `npm run dev`
-
-Runs the app in the development mode.\
-Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
-
-### `npm run test`
-
-Runs the tests.
+> Note: The project has not been updated for the latest Node.js / Vite environment,
+> so tests and build may fail locally. The code is intended as a sample for review.
 
 ## Project Brief
 
-Create a React component called HighScoreApp that consists of:
+Create a React component called `HighScoreApp` that consists of:
 
-1. A button, which adjusts the users score by a number between -100 and 100 when clicked
+1. A button, which adjusts the user's score by a number between -100 and 100 when clicked
 2. A display of the current score
-3. An input field, labeled 'Name', where the user can type their name
-4. A submit button that will make a POST request (to dummy endpoint here) to save their
-   score, name, and number of times they clicked to reach that score
-   ○ Caveat: the user can only click a maximum of 10 times before submitting their
-   score; once they submit their score, the click counter gets reset to 0, and the
-   name input field is cleared.
-5. Style the page — for inspiration you can visit: cobalt.io.
-6. Add messaging to let the user know how many clicks they have left, and if they have
-   reached the maximum number of 10 clicks.
-7. Add a dummied data fetch, assuming that the API service will send you the proper data
-   as an array of objects. The results will NOT be sorted, and can contain from 0+ records.
-   ○ Example:
-   [{name: "Jane Doe", totalPoints: 157, clicks: 5}, {name: "Lily Allen", totalPoints: 234, clicks: 8}, {name: "John Smith", totalPoints: 390, clicks: 10}]
-8. Display a leaderboard table of the top 10 total points scores, showing: name, score, number of clicks, average points per click.
-9. Create a real-time update of the table, so that if the person playing achieves a score that puts them in the leaderboard, show their position in the table. However, the data should be validated, so that if the inputs are empty the submit button cannot be clicked, and if the name already appears in the list, it is updated rather than duplicated. They still need to click the “Send it!” button to save their score, and adjust other positions accordingly, knocking the lowest score out of the display.
-10. Write a couple tests, and note why you chose to cover these particular areas of code.
+3. An input field, labeled 'Name', for the user to type their name
+4. A submit button to save their score, name, and number of clicks to a leaderboard
+   - The user can only click a maximum of 10 times before submitting
+   - Submitting resets the click counter and clears the name input
+5. Messaging to let the user know how many clicks remain
+6. A dummy data fetch simulating a leaderboard
+7. Display a top-10 leaderboard table with: name, score, clicks, average points per click
+8. Real-time updates to the leaderboard when the user achieves a high score
+9. Input validation: prevent submitting with empty name and update existing names rather than duplicating
+10. A couple of sample tests (not runnable with current Node/Vite setup)
+
+## Available Scripts
+
+In the project directory:
+
+### `npm install`
+
+Install the dependencies.
+
+### `npm run dev`
+
+Run the app in development mode. Open [http://localhost:5173](http://localhost:5173) to view it.
+
+> Tests are included in the original code but are **not currently runnable** due to Node/Vite version conflicts.
