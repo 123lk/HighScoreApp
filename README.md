@@ -1,4 +1,4 @@
-# High Score App (Sample)
+# High Score App - updated
 
 This is a previous project demonstrating:
 
